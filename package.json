@@ -1,0 +1,20 @@
+{
+  "name": "pinoy-lm-shop-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PINoy LM SHOP Telegram bot backend starter",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "db:init": "node src/init-db.js && node src/seed.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "grammy": "^1.35.0",
+    "pg": "^8.13.1"
+  }
+}
